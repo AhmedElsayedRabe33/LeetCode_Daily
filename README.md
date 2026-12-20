@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2227-sum-of-subarray-ranges) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -62,6 +63,7 @@
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1078-remove-outermost-parentheses](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1078-remove-outermost-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2227-sum-of-subarray-ranges](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2227-sum-of-subarray-ranges) |
 ## Greedy
 |  |
 | ------- |
@@ -97,4 +99,8 @@
 |  |
 | ------- |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/4084-maximize-sum-of-squares-of-digits) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2227-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
