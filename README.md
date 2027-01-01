@@ -90,6 +90,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/0278-first-bad-version) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2418-minimum-sum-of-squared-difference) |
 ## Bit Manipulation
 |  |
@@ -103,4 +104,8 @@
 |  |
 | ------- |
 | [2227-sum-of-subarray-ranges](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/2227-sum-of-subarray-ranges) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
