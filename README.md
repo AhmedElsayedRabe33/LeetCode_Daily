@@ -26,6 +26,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1904-second-largest-digit-in-a-string](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1904-second-largest-digit-in-a-string) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3260-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/3260-divide-an-array-into-subarrays-with-minimum-cost-ii) |
 | [4047-longest-balanced-subarray-ii](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/4047-longest-balanced-subarray-ii) |
@@ -57,6 +58,7 @@
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1078-remove-outermost-parentheses](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1078-remove-outermost-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [1904-second-largest-digit-in-a-string](https://github.com/AhmedElsayedRabe33/LeetCode_Daily/tree/master/1904-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
